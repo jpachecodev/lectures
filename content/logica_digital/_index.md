@@ -1,6 +1,6 @@
 ---
 title: "Lógica digital"
-weight=1
+weight: 1
 bookCollapseSection: true
 ---
 
