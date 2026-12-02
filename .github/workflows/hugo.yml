@@ -1,0 +1,44 @@
+name: Publicar sitio en GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Descargar tema hugo-book
+        run: |
+          if [ ! -d "themes/hugo-book" ]; then
+            mkdir -p themes
+            git clone --depth 1 https://github.com/alex-shpak/hugo-book themes/hugo-book
+          fi
+      - name: Instalar Hugo
+        run: |
+          wget -O hugo.deb https://github.com/gohugoio/hugo/releases/download/v0.139.0/hugo_extended_0.139.0_linux-amd64.deb
+          sudo dpkg -i hugo.deb
+      - name: Compilar sitio web
+        run: hugo --minify
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
