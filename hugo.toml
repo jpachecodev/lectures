@@ -1,9 +1,21 @@
 baseURL = "https://jpachecodev.github.io/lectures/"
 canonifyURLs = true
-languageCode = "es-ve"
+locale = "es-ve"
 title = "Cátedras de Ingeniería - UC"
 theme = "hugo-book"
 
 [params]
   BookSection = "*"
   BookToC = true
+  BookKaTeX = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
+
+
