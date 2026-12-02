@@ -1,0 +1,8 @@
+baseURL = "https://jpachecodev.github.io/docencia-uc/"
+languageCode = "es-ve"
+title = "Cátedras de Ingeniería - UC"
+theme = "hugo-book"
+
+[params]
+  BookSection = "*"
+  BookToC = true
