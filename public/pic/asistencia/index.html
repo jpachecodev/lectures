@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="es-ve" dir="ltr"
+    data-theme="light"
+    data-layout="centered">
+
+<head><script src="/lectures/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=lectures/livereload" data-no-instant defer></script>
+  
+  <meta name="generator" content="Hugo 0.169.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes).
+Cuadro de actividades programadas por semana de clases Semana Rango de fechas Comentario 01 16/11 – 21/11/2026 Inicio de clases, 17 02 23/11 – 28/11/2026 Clase 23 03 30/11 – 05/12/2026 Clase 30 04 07/12 – 12/12/2026 Clase 7 05 14/12 – 19/12/2026 Clases 14 - RECESO DE FIN DE AÑO: - - 21/12/2026 AL 17/01/2027 - - (4 semanas de receso) - 06 18/01 – 23/01/2027 Reinicio de actividades, 18 07 25/01 – 30/01/2027 Clase 25 08 01/02 – 06/02/2027 Clase 01 09 08/02 – 13/02/2027 Clase 8 10 15/02 – 20/02/2027 Clase 15 11 22/02 – 27/02/2027 Clase 22 12 01/03 – 06/03/2027 Clase 01 13 08/03 – 13/03/2027 Clase 08 14 15/03 – 20/03/2027 Clase 15 ASUETO DE SEMANA SANTA 22/03/2027 AL 28/03/2027 15 29/03 – 03/04/2027 Clases 29 16 05/04 – 10/04/2027 Clases 05 17 12/04 – 17/04/2027 Aplicación de examen recuperativo Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes). Leyenda: P = Presente | J = Inasistencia justificada | I = Inasistencia | — = Sesión no dictada | A = Activo | R = Retirado | *= Sesión por realizarse Bloque I — Sesiones S01 a S05 N° Cédula (parcial) Apellidos y Nombres Estado S01 (17/11) S02 (23/11) S03 (30/11) S04 (7/12) S05 (14/12) 01 ***876 ALVAREZ P JESUS A A - P 02 ***679 ANZOLA H DARVY Y A - P 03 ***792 ARIAS R YENDER J A - P 04 ***694 BARRIOS A CARLOS J A - I 05 ***492 CAMACHO M ERIC R A - P 06 32173495 CARRILLO O ANDRI A - P 07 19411003 CLAMERAN A OSWALDO J A - P 08 30195188 CONTRERAS R YEISON F R - I 09 31482787 FAJARDO M LEONARDO A A - P 10 19990956 FIGUEREDO Z JOHNNY D A - P 11 30241639 GARVETTI D JUAN A A - P 12 31847840 GONZALEZ L ALEXANDRA E A - P 13 28681761 GRATEROL F FRANCISCO J A - P 14 28331271 HERRERA S ANNDY J A - I 15 32638943 JIMENEZ M ETHAN R A - P 16 31371399 LOPEZ S JAVIER E A - P 17 31219927 LOVERA C ALEJANDRO J A - P 18 31758535 LOZANO R FERNANDO J A - P 19 30494751 MARTINEZ D RAFAEL E A - P 20 24570691 MARTINEZ M WILLIAMS A A - P 21 31083681 MARTINEZ R DIEGO A A - P 22 31219357 MARTINEZ Y ROBERTO A A - P 23 30417749 PADRON G ANDRES D A - P 24 19615809 PEREZ F FREDDY J A - P 25 31122279 REINA P JUAN D A - I 26 29978592 REÑE V LEONARDO A A - P 27 30067324 RIOS P GENELIS R A - P 28 26899651 RIVAS S ROSMERY A A - P 29 27356091 ROMERO C MARCO A A - I 30 28306868 ROMERO M SAMUEL E A - P 31 27356600 TORREALBA T CAROLINA N A - I 32 26020390 TORRENEGRA N JHON D A - I 33 19161860 VARGAS M ALEXIS J A - P ">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="http://localhost:1313/lectures/pic/asistencia/">
+	<meta property="og:site_name" content="Cátedras de Ingeniería - UC">
+	<meta property="og:title" content="Control de asistencia">
+	<meta property="og:description" content="Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes).
+Cuadro de actividades programadas por semana de clases Semana Rango de fechas Comentario 01 16/11 – 21/11/2026 Inicio de clases, 17 02 23/11 – 28/11/2026 Clase 23 03 30/11 – 05/12/2026 Clase 30 04 07/12 – 12/12/2026 Clase 7 05 14/12 – 19/12/2026 Clases 14 - RECESO DE FIN DE AÑO: - - 21/12/2026 AL 17/01/2027 - - (4 semanas de receso) - 06 18/01 – 23/01/2027 Reinicio de actividades, 18 07 25/01 – 30/01/2027 Clase 25 08 01/02 – 06/02/2027 Clase 01 09 08/02 – 13/02/2027 Clase 8 10 15/02 – 20/02/2027 Clase 15 11 22/02 – 27/02/2027 Clase 22 12 01/03 – 06/03/2027 Clase 01 13 08/03 – 13/03/2027 Clase 08 14 15/03 – 20/03/2027 Clase 15 ASUETO DE SEMANA SANTA 22/03/2027 AL 28/03/2027 15 29/03 – 03/04/2027 Clases 29 16 05/04 – 10/04/2027 Clases 05 17 12/04 – 17/04/2027 Aplicación de examen recuperativo Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes). Leyenda: P = Presente | J = Inasistencia justificada | I = Inasistencia | — = Sesión no dictada | A = Activo | R = Retirado | *= Sesión por realizarse Bloque I — Sesiones S01 a S05 N° Cédula (parcial) Apellidos y Nombres Estado S01 (17/11) S02 (23/11) S03 (30/11) S04 (7/12) S05 (14/12) 01 ***876 ALVAREZ P JESUS A A - P 02 ***679 ANZOLA H DARVY Y A - P 03 ***792 ARIAS R YENDER J A - P 04 ***694 BARRIOS A CARLOS J A - I 05 ***492 CAMACHO M ERIC R A - P 06 32173495 CARRILLO O ANDRI A - P 07 19411003 CLAMERAN A OSWALDO J A - P 08 30195188 CONTRERAS R YEISON F R - I 09 31482787 FAJARDO M LEONARDO A A - P 10 19990956 FIGUEREDO Z JOHNNY D A - P 11 30241639 GARVETTI D JUAN A A - P 12 31847840 GONZALEZ L ALEXANDRA E A - P 13 28681761 GRATEROL F FRANCISCO J A - P 14 28331271 HERRERA S ANNDY J A - I 15 32638943 JIMENEZ M ETHAN R A - P 16 31371399 LOPEZ S JAVIER E A - P 17 31219927 LOVERA C ALEJANDRO J A - P 18 31758535 LOZANO R FERNANDO J A - P 19 30494751 MARTINEZ D RAFAEL E A - P 20 24570691 MARTINEZ M WILLIAMS A A - P 21 31083681 MARTINEZ R DIEGO A A - P 22 31219357 MARTINEZ Y ROBERTO A A - P 23 30417749 PADRON G ANDRES D A - P 24 19615809 PEREZ F FREDDY J A - P 25 31122279 REINA P JUAN D A - I 26 29978592 REÑE V LEONARDO A A - P 27 30067324 RIOS P GENELIS R A - P 28 26899651 RIVAS S ROSMERY A A - P 29 27356091 ROMERO C MARCO A A - I 30 28306868 ROMERO M SAMUEL E A - P 31 27356600 TORREALBA T CAROLINA N A - I 32 26020390 TORRENEGRA N JHON D A - I 33 19161860 VARGAS M ALEXIS J A - P">
+	<meta property="og:locale" content="es_ve">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="pic">
+
+
+	<meta itemprop="name" content="Control de asistencia">
+	<meta itemprop="description" content="Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes).
+Cuadro de actividades programadas por semana de clases Semana Rango de fechas Comentario 01 16/11 – 21/11/2026 Inicio de clases, 17 02 23/11 – 28/11/2026 Clase 23 03 30/11 – 05/12/2026 Clase 30 04 07/12 – 12/12/2026 Clase 7 05 14/12 – 19/12/2026 Clases 14 - RECESO DE FIN DE AÑO: - - 21/12/2026 AL 17/01/2027 - - (4 semanas de receso) - 06 18/01 – 23/01/2027 Reinicio de actividades, 18 07 25/01 – 30/01/2027 Clase 25 08 01/02 – 06/02/2027 Clase 01 09 08/02 – 13/02/2027 Clase 8 10 15/02 – 20/02/2027 Clase 15 11 22/02 – 27/02/2027 Clase 22 12 01/03 – 06/03/2027 Clase 01 13 08/03 – 13/03/2027 Clase 08 14 15/03 – 20/03/2027 Clase 15 ASUETO DE SEMANA SANTA 22/03/2027 AL 28/03/2027 15 29/03 – 03/04/2027 Clases 29 16 05/04 – 10/04/2027 Clases 05 17 12/04 – 17/04/2027 Aplicación de examen recuperativo Registro acumulado de asistencia por sesión para el período 2-2026 (clases Lunes). Leyenda: P = Presente | J = Inasistencia justificada | I = Inasistencia | — = Sesión no dictada | A = Activo | R = Retirado | *= Sesión por realizarse Bloque I — Sesiones S01 a S05 N° Cédula (parcial) Apellidos y Nombres Estado S01 (17/11) S02 (23/11) S03 (30/11) S04 (7/12) S05 (14/12) 01 ***876 ALVAREZ P JESUS A A - P 02 ***679 ANZOLA H DARVY Y A - P 03 ***792 ARIAS R YENDER J A - P 04 ***694 BARRIOS A CARLOS J A - I 05 ***492 CAMACHO M ERIC R A - P 06 32173495 CARRILLO O ANDRI A - P 07 19411003 CLAMERAN A OSWALDO J A - P 08 30195188 CONTRERAS R YEISON F R - I 09 31482787 FAJARDO M LEONARDO A A - P 10 19990956 FIGUEREDO Z JOHNNY D A - P 11 30241639 GARVETTI D JUAN A A - P 12 31847840 GONZALEZ L ALEXANDRA E A - P 13 28681761 GRATEROL F FRANCISCO J A - P 14 28331271 HERRERA S ANNDY J A - I 15 32638943 JIMENEZ M ETHAN R A - P 16 31371399 LOPEZ S JAVIER E A - P 17 31219927 LOVERA C ALEJANDRO J A - P 18 31758535 LOZANO R FERNANDO J A - P 19 30494751 MARTINEZ D RAFAEL E A - P 20 24570691 MARTINEZ M WILLIAMS A A - P 21 31083681 MARTINEZ R DIEGO A A - P 22 31219357 MARTINEZ Y ROBERTO A A - P 23 30417749 PADRON G ANDRES D A - P 24 19615809 PEREZ F FREDDY J A - P 25 31122279 REINA P JUAN D A - I 26 29978592 REÑE V LEONARDO A A - P 27 30067324 RIOS P GENELIS R A - P 28 26899651 RIVAS S ROSMERY A A - P 29 27356091 ROMERO C MARCO A A - I 30 28306868 ROMERO M SAMUEL E A - P 31 27356600 TORREALBA T CAROLINA N A - I 32 26020390 TORRENEGRA N JHON D A - I 33 19161860 VARGAS M ALEXIS J A - P">
+	<meta itemprop="wordCount" content="522">
+
+<title>Control de asistencia • Cátedras de Ingeniería - UC</title>
+<link rel="icon" href="http://localhost:1313/lectures/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="http://localhost:1313/lectures/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="http://localhost:1313/lectures/apple-touch-icon.png">
+
+<link rel="manifest" href="http://localhost:1313/lectures/manifest.json">
+<link rel="canonical" href="http://localhost:1313/lectures/pic/asistencia/">
+<link rel="stylesheet" href="http://localhost:1313/lectures/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
+
+
+<script type="module" src="http://localhost:1313/lectures/en.search.min.33529f2095c20e9168a774f9d3edc0ab1b791fa2a9ff6bb6c830ef2e69d95395.js" integrity="sha256-M1KfIJXCDpFop3T50&#43;3Aqxt5H6Kp/2u2yDDvLmnZU5U=" crossorigin="anonymous"></script>
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '\\[', right: '\\]', display: true}
+    ]
+  });"></script>
+
+
+</head>
+
+<body dir="ltr" class="book-kind-page book-type-pic">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
+  <nav>
+<div class="book-brand">
+  <a class="flex align-center" href="http://localhost:1313/lectures/"><span>Cátedras de Ingeniería - UC</span>
+  </a>
+</div>
+
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="Search"
+    aria-label="Search"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-fb27c3a36eb7d340bf64e5cf4c3844a3" class="toggle"  />
+    <label for="section-fb27c3a36eb7d340bf64e5cf4c3844a3" class="flex">
+      <a href="http://localhost:1313/lectures/arquitectura_1/" class="">
+        Arquitectura del Computador I (SA8E06)</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/" class="">
+      Ejercicios de rendimiento del computador</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/arquitectura_1/asistencia/" class="">
+      Control de asistencia</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-f1c02c64253b2c565c6fd6c7a584e929" class="toggle"  />
+    <label for="section-f1c02c64253b2c565c6fd6c7a584e929" class="flex">
+      <a href="http://localhost:1313/lectures/logica_digital/" class="">
+        Lógica digital</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-4188f5e6558d71ea0ec988218c8716d1" class="toggle" checked />
+    <label for="section-4188f5e6558d71ea0ec988218c8716d1" class="flex">
+      <a href="http://localhost:1313/lectures/pic/" class="">
+        Principios de Ingeniería de las Comunicaciones (EC7E05)</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/pic/asistencia/" class="active">
+      Control de asistencia</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+
+  </div>
+</aside>
+ 
+
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
+  </label>
+
+  <div class="book-brand">
+  <a class="flex align-center" href="http://localhost:1313/lectures/"><span>Cátedras de Ingeniería - UC</span>
+  </a>
+</div>
+
+
+  
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
+  
+</div>
+
+ 
+    </header>
+
+    <main class="book-page">
+      
+      
+  
+
+      
+  <article class="markdown book-article"><p>Registro acumulado de asistencia por sesión para el período <strong>2-2026</strong> (clases Lunes).</p>
+<h2 id="cuadro-de-actividades-programadas-por-semana-de-clases">Cuadro de actividades programadas por semana de clases<a class="anchor" href="#cuadro-de-actividades-programadas-por-semana-de-clases" aria-label="Link"></a></h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: center">Semana</th>
+					<th style="text-align: center">Rango de fechas</th>
+					<th style="text-align: center">Comentario</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: center">01</td>
+					<td style="text-align: center">16/11 – 21/11/2026</td>
+					<td style="text-align: center">Inicio de clases, 17</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">02</td>
+					<td style="text-align: center">23/11 – 28/11/2026</td>
+					<td style="text-align: center">Clase 23</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">03</td>
+					<td style="text-align: center">30/11 – 05/12/2026</td>
+					<td style="text-align: center">Clase 30</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">04</td>
+					<td style="text-align: center">07/12 – 12/12/2026</td>
+					<td style="text-align: center">Clase 7</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">05</td>
+					<td style="text-align: center">14/12 – 19/12/2026</td>
+					<td style="text-align: center">Clases 14</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">-</td>
+					<td style="text-align: center">RECESO DE FIN DE AÑO:</td>
+					<td style="text-align: center">-</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">-</td>
+					<td style="text-align: center">21/12/2026 AL 17/01/2027</td>
+					<td style="text-align: center">-</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">-</td>
+					<td style="text-align: center">(4 semanas de receso)</td>
+					<td style="text-align: center">-</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">06</td>
+					<td style="text-align: center">18/01 – 23/01/2027</td>
+					<td style="text-align: center">Reinicio de actividades, 18</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">07</td>
+					<td style="text-align: center">25/01 – 30/01/2027</td>
+					<td style="text-align: center">Clase 25</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">08</td>
+					<td style="text-align: center">01/02 – 06/02/2027</td>
+					<td style="text-align: center">Clase 01</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">09</td>
+					<td style="text-align: center">08/02 – 13/02/2027</td>
+					<td style="text-align: center">Clase 8</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">10</td>
+					<td style="text-align: center">15/02 – 20/02/2027</td>
+					<td style="text-align: center">Clase 15</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">11</td>
+					<td style="text-align: center">22/02 – 27/02/2027</td>
+					<td style="text-align: center">Clase 22</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">12</td>
+					<td style="text-align: center">01/03 – 06/03/2027</td>
+					<td style="text-align: center">Clase 01</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">13</td>
+					<td style="text-align: center">08/03 – 13/03/2027</td>
+					<td style="text-align: center">Clase 08</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">14</td>
+					<td style="text-align: center">15/03 – 20/03/2027</td>
+					<td style="text-align: center">Clase 15</td>
+			</tr>
+			<tr>
+					<td style="text-align: center"></td>
+					<td style="text-align: center">ASUETO DE SEMANA SANTA</td>
+					<td style="text-align: center"></td>
+			</tr>
+			<tr>
+					<td style="text-align: center"></td>
+					<td style="text-align: center">22/03/2027 AL 28/03/2027</td>
+					<td style="text-align: center"></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">15</td>
+					<td style="text-align: center">29/03 – 03/04/2027</td>
+					<td style="text-align: center">Clases 29</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">16</td>
+					<td style="text-align: center">05/04 – 10/04/2027</td>
+					<td style="text-align: center">Clases 05</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">17</td>
+					<td style="text-align: center">12/04 – 17/04/2027</td>
+					<td style="text-align: center">Aplicación de examen recuperativo</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="registro-acumulado-de-asistencia-por-sesión-para-el-período-2-2026-clases-lunes">Registro acumulado de asistencia por sesión para el período <strong>2-2026</strong> (clases Lunes).<a class="anchor" href="#registro-acumulado-de-asistencia-por-sesi%c3%b3n-para-el-per%c3%adodo-2-2026-clases-lunes" aria-label="Link"></a></h2>
+<ul>
+<li><strong>Leyenda:</strong> <code>P</code> = Presente | <code>J</code> = Inasistencia justificada | <code>I</code> = Inasistencia | <code>—</code> = Sesión no dictada | <code>A</code> = Activo | <code>R</code> = Retirado | <code>*</code>= Sesión por realizarse</li>
+</ul>
+<h3 id="bloque-i--sesiones-s01-a-s05">Bloque I — Sesiones S01 a S05<a class="anchor" href="#bloque-i--sesiones-s01-a-s05" aria-label="Link"></a></h3>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: center">N°</th>
+					<th style="text-align: center">Cédula (parcial)</th>
+					<th style="text-align: left">Apellidos y Nombres</th>
+					<th style="text-align: center">Estado</th>
+					<th style="text-align: center">S01 (17/11)</th>
+					<th style="text-align: center">S02 (23/11)</th>
+					<th style="text-align: center">S03 (30/11)</th>
+					<th style="text-align: center">S04 (7/12)</th>
+					<th style="text-align: center">S05 (14/12)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: center">01</td>
+					<td style="text-align: center"><code>***876</code></td>
+					<td style="text-align: left">ALVAREZ P JESUS A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">02</td>
+					<td style="text-align: center"><code>***679</code></td>
+					<td style="text-align: left">ANZOLA H DARVY Y</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">03</td>
+					<td style="text-align: center"><code>***792</code></td>
+					<td style="text-align: left">ARIAS R YENDER J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">04</td>
+					<td style="text-align: center"><code>***694</code></td>
+					<td style="text-align: left">BARRIOS A CARLOS J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">05</td>
+					<td style="text-align: center"><code>***492</code></td>
+					<td style="text-align: left">CAMACHO M ERIC R</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">06</td>
+					<td style="text-align: center"><code>32173495</code></td>
+					<td style="text-align: left">CARRILLO O ANDRI</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">07</td>
+					<td style="text-align: center"><code>19411003</code></td>
+					<td style="text-align: left">CLAMERAN A OSWALDO J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">08</td>
+					<td style="text-align: center"><code>30195188</code></td>
+					<td style="text-align: left">CONTRERAS R YEISON F</td>
+					<td style="text-align: center"><code>R</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">09</td>
+					<td style="text-align: center"><code>31482787</code></td>
+					<td style="text-align: left">FAJARDO M LEONARDO A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">10</td>
+					<td style="text-align: center"><code>19990956</code></td>
+					<td style="text-align: left">FIGUEREDO Z JOHNNY D</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">11</td>
+					<td style="text-align: center"><code>30241639</code></td>
+					<td style="text-align: left">GARVETTI D JUAN A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">12</td>
+					<td style="text-align: center"><code>31847840</code></td>
+					<td style="text-align: left">GONZALEZ L ALEXANDRA E</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">13</td>
+					<td style="text-align: center"><code>28681761</code></td>
+					<td style="text-align: left">GRATEROL F FRANCISCO J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">14</td>
+					<td style="text-align: center"><code>28331271</code></td>
+					<td style="text-align: left">HERRERA S ANNDY J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">15</td>
+					<td style="text-align: center"><code>32638943</code></td>
+					<td style="text-align: left">JIMENEZ M ETHAN R</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">16</td>
+					<td style="text-align: center"><code>31371399</code></td>
+					<td style="text-align: left">LOPEZ S JAVIER E</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">17</td>
+					<td style="text-align: center"><code>31219927</code></td>
+					<td style="text-align: left">LOVERA C ALEJANDRO J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">18</td>
+					<td style="text-align: center"><code>31758535</code></td>
+					<td style="text-align: left">LOZANO R FERNANDO J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">19</td>
+					<td style="text-align: center"><code>30494751</code></td>
+					<td style="text-align: left">MARTINEZ D RAFAEL E</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">20</td>
+					<td style="text-align: center"><code>24570691</code></td>
+					<td style="text-align: left">MARTINEZ M WILLIAMS A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">21</td>
+					<td style="text-align: center"><code>31083681</code></td>
+					<td style="text-align: left">MARTINEZ R DIEGO A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">22</td>
+					<td style="text-align: center"><code>31219357</code></td>
+					<td style="text-align: left">MARTINEZ Y ROBERTO A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">23</td>
+					<td style="text-align: center"><code>30417749</code></td>
+					<td style="text-align: left">PADRON G ANDRES D</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">24</td>
+					<td style="text-align: center"><code>19615809</code></td>
+					<td style="text-align: left">PEREZ F FREDDY J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">25</td>
+					<td style="text-align: center"><code>31122279</code></td>
+					<td style="text-align: left">REINA P JUAN D</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">26</td>
+					<td style="text-align: center"><code>29978592</code></td>
+					<td style="text-align: left">REÑE V LEONARDO A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">27</td>
+					<td style="text-align: center"><code>30067324</code></td>
+					<td style="text-align: left">RIOS P GENELIS R</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">28</td>
+					<td style="text-align: center"><code>26899651</code></td>
+					<td style="text-align: left">RIVAS S ROSMERY A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">29</td>
+					<td style="text-align: center"><code>27356091</code></td>
+					<td style="text-align: left">ROMERO C MARCO A</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">30</td>
+					<td style="text-align: center"><code>28306868</code></td>
+					<td style="text-align: left">ROMERO M SAMUEL E</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">31</td>
+					<td style="text-align: center"><code>27356600</code></td>
+					<td style="text-align: left">TORREALBA T CAROLINA N</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">32</td>
+					<td style="text-align: center"><code>26020390</code></td>
+					<td style="text-align: left">TORRENEGRA N JHON D</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>I</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: center">33</td>
+					<td style="text-align: center"><code>19161860</code></td>
+					<td style="text-align: left">VARGAS M ALEXIS J</td>
+					<td style="text-align: center"><code>A</code></td>
+					<td style="text-align: center"><code>-</code></td>
+					<td style="text-align: center"><code>P</code></td>
+					<td></td>
+					<td></td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+</article>
+ 
+      
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+
+<div>
+
+</div>
+
+<div>
+
+</div>
+
+</div>
+
+<div class="flex flex-wrap justify-between">
+    <span>
+    
+      <a href="http://localhost:1313/lectures/pic/" class="flex align-center">
+        <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#backward"></use></svg>
+        <span>Principios de Ingeniería de las Comunicaciones (EC7E05)</span>
+      </a>
+    
+    </span>
+    <span>
+    
+    </span>
+  </div>
+
+ 
+        
+  
+ 
+        
+        
+  
+ 
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
+
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
+
+    
+  
+  <aside class="book-toc" aria-label="Table of Contents">
+    <div class="book-toc-content">
+      
+  
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#cuadro-de-actividades-programadas-por-semana-de-clases">Cuadro de actividades programadas por semana de clases</a></li>
+    <li><a href="#registro-acumulado-de-asistencia-por-sesión-para-el-período-2-2026-clases-lunes">Registro acumulado de asistencia por sesión para el período <strong>2-2026</strong> (clases Lunes).</a>
+      <ul>
+        <li><a href="#bloque-i--sesiones-s01-a-s05">Bloque I — Sesiones S01 a S05</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+
+
+
+
+
+    </div>
+  </aside>
+  
+ 
+  </div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

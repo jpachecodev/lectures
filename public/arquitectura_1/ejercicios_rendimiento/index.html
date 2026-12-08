@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es-ve" dir="ltr"
+    data-theme="light"
+    data-layout="centered">
+
+<head><script src="/lectures/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=lectures/livereload" data-no-instant defer></script>
+  
+  <meta name="generator" content="Hugo 0.169.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ejercicios de rendimiento Problema 1 Un procesador P1 funciona a una frecuencia de 3 GHz y tiene un CPI de 1.5. ¿Cual es su rendimiento medido en instrucciones por segundo?
+Solución Debemos aplicar la expresión siguiente para una sola instrucción: $$ t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1.5}{3 \times 10^{9}} = 0.5 \times 10^{-9}\text{s} $$ Calculamos ahora el rendimiento como: $$ R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s} $$ Problema 2 Un procesador P2 funciona a una frecuencia de 2.5GHz y tiene un CPI de 1.0. ¿Cual es su rendimiento medido en instrucciones por segundo?
+">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/">
+	<meta property="og:site_name" content="Cátedras de Ingeniería - UC">
+	<meta property="og:title" content="Ejercicios de rendimiento del computador">
+	<meta property="og:description" content="Ejercicios de rendimiento Problema 1 Un procesador P1 funciona a una frecuencia de 3 GHz y tiene un CPI de 1.5. ¿Cual es su rendimiento medido en instrucciones por segundo?
+Solución Debemos aplicar la expresión siguiente para una sola instrucción: $$ t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1.5}{3 \times 10^{9}} = 0.5 \times 10^{-9}\text{s} $$ Calculamos ahora el rendimiento como: $$ R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s} $$ Problema 2 Un procesador P2 funciona a una frecuencia de 2.5GHz y tiene un CPI de 1.0. ¿Cual es su rendimiento medido en instrucciones por segundo?">
+	<meta property="og:locale" content="es_ve">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="arquitectura_1">
+
+
+	<meta itemprop="name" content="Ejercicios de rendimiento del computador">
+	<meta itemprop="description" content="Ejercicios de rendimiento Problema 1 Un procesador P1 funciona a una frecuencia de 3 GHz y tiene un CPI de 1.5. ¿Cual es su rendimiento medido en instrucciones por segundo?
+Solución Debemos aplicar la expresión siguiente para una sola instrucción: $$ t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1.5}{3 \times 10^{9}} = 0.5 \times 10^{-9}\text{s} $$ Calculamos ahora el rendimiento como: $$ R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s} $$ Problema 2 Un procesador P2 funciona a una frecuencia de 2.5GHz y tiene un CPI de 1.0. ¿Cual es su rendimiento medido en instrucciones por segundo?">
+	<meta itemprop="wordCount" content="885">
+
+<title>Ejercicios de rendimiento del computador • Cátedras de Ingeniería - UC</title>
+<link rel="icon" href="http://localhost:1313/lectures/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="http://localhost:1313/lectures/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="http://localhost:1313/lectures/apple-touch-icon.png">
+
+<link rel="manifest" href="http://localhost:1313/lectures/manifest.json">
+<link rel="canonical" href="http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/">
+<link rel="stylesheet" href="http://localhost:1313/lectures/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
+
+
+<script type="module" src="http://localhost:1313/lectures/en.search.min.33529f2095c20e9168a774f9d3edc0ab1b791fa2a9ff6bb6c830ef2e69d95395.js" integrity="sha256-M1KfIJXCDpFop3T50&#43;3Aqxt5H6Kp/2u2yDDvLmnZU5U=" crossorigin="anonymous"></script>
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '\\[', right: '\\]', display: true}
+    ]
+  });"></script>
+
+
+</head>
+
+<body dir="ltr" class="book-kind-page book-type-arquitectura_1">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
+  <nav>
+<div class="book-brand">
+  <a class="flex align-center" href="http://localhost:1313/lectures/"><span>Cátedras de Ingeniería - UC</span>
+  </a>
+</div>
+
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="Search"
+    aria-label="Search"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-fb27c3a36eb7d340bf64e5cf4c3844a3" class="toggle" checked />
+    <label for="section-fb27c3a36eb7d340bf64e5cf4c3844a3" class="flex">
+      <a href="http://localhost:1313/lectures/arquitectura_1/" class="">
+        Arquitectura del Computador I (SA8E06)</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/" class="active">
+      Ejercicios de rendimiento del computador</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/arquitectura_1/asistencia/" class="">
+      Control de asistencia</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-f1c02c64253b2c565c6fd6c7a584e929" class="toggle"  />
+    <label for="section-f1c02c64253b2c565c6fd6c7a584e929" class="flex">
+      <a href="http://localhost:1313/lectures/logica_digital/" class="">
+        Lógica digital</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-4188f5e6558d71ea0ec988218c8716d1" class="toggle"  />
+    <label for="section-4188f5e6558d71ea0ec988218c8716d1" class="flex">
+      <a href="http://localhost:1313/lectures/pic/" class="">
+        Principios de Ingeniería de las Comunicaciones (EC7E05)</a>
+      <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#chevron-right"></use></svg>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="http://localhost:1313/lectures/pic/asistencia/" class="">
+      Control de asistencia</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+
+  </div>
+</aside>
+ 
+
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
+  </label>
+
+  <div class="book-brand">
+  <a class="flex align-center" href="http://localhost:1313/lectures/"><span>Cátedras de Ingeniería - UC</span>
+  </a>
+</div>
+
+
+  
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
+  
+</div>
+
+ 
+    </header>
+
+    <main class="book-page">
+      
+      
+  
+
+      
+  <article class="markdown book-article"><h1 id="ejercicios-de-rendimiento">Ejercicios de rendimiento<a class="anchor" href="#ejercicios-de-rendimiento" aria-label="Link"></a></h1>
+<h3 id="problema-1">Problema 1<a class="anchor" href="#problema-1" aria-label="Link"></a></h3>
+<p>Un procesador P1 funciona a una frecuencia de 3 GHz y tiene un CPI de 1.5. ¿Cual es su rendimiento medido en instrucciones por segundo?</p>
+<h4 id="solución">Solución<a class="anchor" href="#soluci%c3%b3n" aria-label="Link"></a></h4>
+<p>Debemos aplicar la expresión siguiente para una sola instrucción:
+</p>
+$$
+t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1.5}{3 \times 10^{9}} = 0.5 \times 10^{-9}\text{s}
+$$<p>Calculamos ahora el rendimiento como:
+</p>
+$$
+R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s}
+$$<h3 id="problema-2">Problema 2<a class="anchor" href="#problema-2" aria-label="Link"></a></h3>
+<p>Un procesador P2 funciona a una frecuencia de 2.5GHz y tiene un CPI de 1.0. ¿Cual es su rendimiento medido en instrucciones por segundo?</p>
+<h4 id="solución-1">Solución<a class="anchor" href="#soluci%c3%b3n-1" aria-label="Link"></a></h4>
+$$
+t_{\text{CPU2}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1}{2.5 \times 10^{9}} = 0.4 \times 10^{-9}\text{s}
+$$<p>Rendimiento:
+</p>
+$$
+R_{\text{P1}} = \frac{1}{t_{\text{CPU2}}} = \frac{1}{0.4 \times 10 ^{-9}} = 2.5 \times 10^{9} \, \text{intrucciones/s}
+$$<h3 id="problema-3">Problema 3<a class="anchor" href="#problema-3" aria-label="Link"></a></h3>
+<p>Un procesador P3 funciona a una frecuencia de 4Ghz y tiene un CPI de 2.2, realice:</p>
+<ul>
+<li>Calcular su rendimiento en instrucciones por segundo</li>
+<li>Comparar los procesadores P1, P2 y P3 de los problemas anteriores. ¿Cuál tiene mejor rendimiento?</li>
+</ul>
+<h4 id="solución-2">Solución<a class="anchor" href="#soluci%c3%b3n-2" aria-label="Link"></a></h4>
+<p>Cálculo del rendimiento:
+</p>
+$$
+t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 2.2}{4 \times 10^{9}} = 0.55 \times 10^{-9}\text{s}
+$$$$
+R_{\text{P3}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.55 \times 10 ^{-9}} = 1.88 \times 10^{9} \, \text{intrucciones/s}
+$$<p>Para la comparación usaremos una expresión nueva <em>Mips: millones de instrucciones por segundo</em>, de esta forma:</p>
+<ul>
+<li>Procesador P1 = 2000 Mips</li>
+<li>Procesador P2 = 2500 Mips</li>
+<li>Procesador P3 = 1800 Mips</li>
+</ul>
+<p>El procesador más rápido es el P2, con 2500 Mips</p>
+<h3 id="problema-4">Problema 4<a class="anchor" href="#problema-4" aria-label="Link"></a></h3>
+<p>Usando el procesador P3 que tiene una frecuencia de 4Ghz y un CPI de 2.2. Si éste tarda en ejecutar un programa en 10 segundos:</p>
+<ul>
+<li>¿Cuántos ciclos de reloj ha tardado en ejecutar el programa?</li>
+<li>¿Cuántas instrucciones ha ejecutado en total?</li>
+</ul>
+<h4 id="solución-3">Solución<a class="anchor" href="#soluci%c3%b3n-3" aria-label="Link"></a></h4>
+<p>El tiempo de CPU es:
+</p>
+$$
+t_{\text{CPU1}} =\frac{\text{Ciclos}}{f_{\text{clk}}}
+$$<p>
+Así despejando los Ciclos
+</p>
+$$
+\text{Ciclos} = t_{\text{CPU3}} \cdot f_{\text{clk}} = 10 \text{s} \cdot 4 \times 10^{9} \text{1/s} = 40 \times 10^{9}
+$$<p>Las instrucciones se obtienen de:
+</p>
+$$
+\text{Ciclos} = \text{I} \cdot \text{CPI}
+\text{I} = \frac{\text{Ciclos}}{\text{CPI}} =\frac{40 \times 10^{9}}{2.2} = 18.2 \times 10^{9}
+$$<p>En total el procesador P3 ha ejecutado $18.2 \times 10^{9}$ instrucciones.</p>
+<h3 id="problema--5">Problema  5<a class="anchor" href="#problema--5" aria-label="Link"></a></h3>
+<p>Usando el procesador P3 de los ejercicios 3 y 4. Se desea que la ejecución del programa del problema 4 se reduzca en un 30%, esto genera un incremento del 20% en el CPI. ¿Cuál debe ser la nueva frecuencia de reloj para conseguir esta reducción del tiempo de ejecución?</p>
+<h4 id="solución-4">Solución<a class="anchor" href="#soluci%c3%b3n-4" aria-label="Link"></a></h4>
+<p>De la expresión de $t_{\text{CPU}}$, puede despejarse la frecuencia de reloj:
+</p>
+$$
+t_{\text{CPU}} = \frac{\text{I} \cdot \text{CPI}_3}{f_{\text{clk}} }
+$$<p>
+De los datos del problema podemos obtener $\text{CPI}^{'}$, $t_{\text{CPU3}^{'}}$ como:
+Los CPI se aumentarán en un 20%, esto sería:
+</p>
+$$
+\text{CPI}^{'} = 1,2\text{CPI} = 2.64
+$$<p>
+Reducción del 30% del tiempo de ejecución del problema original:
+</p>
+$$
+t_{\text{CPU3}^{'}} = 0.7 t_\text{CPU3} = 0.7\cdot 10 = 7
+$$<p>Usaremos la misma cantidad de instrucciones del problema original $18.2 \times 10^{9}$ para calcular la nueva frecuencia de reloj
+</p>
+$$
+f_{\text{clk}}^{'} = 6.8 \text{GHz}
+$$<p>
+El procesador debería cambiar la frecuencia de 4 GHz a 6.8 GHz</p>
+<h3 id="problema-6">Problema 6<a class="anchor" href="#problema-6" aria-label="Link"></a></h3>
+<p>Las instrucciones de una arquitectura de un procesador se pueden agrupar en 4 clases (A, B, C y D). Diferentes fabricantes han implementado estas instrucciones en los procesadores P1 y P2 (Los mismos de los problemas 1 y 2). Cada clase tiene un CPI según esta tabla:</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: center">Procesador</th>
+					<th style="text-align: center">A</th>
+					<th style="text-align: center">B</th>
+					<th style="text-align: center">C</th>
+					<th style="text-align: center">D</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: center">1</td>
+					<td style="text-align: center">1</td>
+					<td style="text-align: center">2</td>
+					<td style="text-align: center">3</td>
+					<td style="text-align: center">3</td>
+			</tr>
+			<tr>
+					<td style="text-align: center">2</td>
+					<td style="text-align: center">2</td>
+					<td style="text-align: center">2</td>
+					<td style="text-align: center">2</td>
+					<td style="text-align: center">2</td>
+			</tr>
+	</tbody>
+</table>
+<p>Por ejemplo, el P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el P2 se tarda 2 ciclos para estas mismas instrucciones.</p>
+<p>Se desea ejecutar un <em>benchmark</em> de un millón de instrucciones. De todas ellas el 10% son del tipo A, 20% del tipo B, el 50% del tipo C, y el 20% del tipo D.</p>
+<ul>
+<li>¿Cuántos ciclos tarda en ejecutar el programa <em>benchmark</em> el P1?</li>
+<li>¿Cuánto tiempo tarda el P1 en ejecutar el programa?</li>
+<li>¿Cuántos ciclos tarda el P2?</li>
+<li>¿Cuántos tiempo tarda el P2?</li>
+<li>¿En qué medida algún procesador es más rápido que otro?</li>
+<li>Calcule los CPI de cada procesador</li>
+</ul>
+<h4 id="solución-5">Solución<a class="anchor" href="#soluci%c3%b3n-5" aria-label="Link"></a></h4>
+<p>Si $N$ es el número de instrucciones total del <em>benchmark</em>, la relación porcentual de las instrucciones según la implementación puede expresarse como:
+</p>
+$$
+\text{TIPO}_A = 0.1 \cdot N \\
+\text{TIPO}_B = 0.2 \cdot N \\
+\text{TIPO}_C = 0.5 \cdot N \\
+\text{TIPO}_D = 0.2 \cdot N \\
+$$<p>Para calcular el número de ciclos que tarda en ejecutarse en el P1, hacemos:</p>
+$$
+\text{CICLOS}_{P1}  = (0.1·\cdot·N)\cdot 1 + (0.2·\cdot·N) \cdot 2 + (0.5·\cdot·N) \cdot 3 + (0.5·\cdot·N)·\cdot·3 \\
+\text{CICLOS}_{P1}  = 2.6 \cdot N
+$$<p>P1 tarda 2.6 millones de ciclos</p>
+<p>Para calcular el tiempo de ejecución:</p>
+$$
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}} = \frac{2.6 \times 10^{6}}{2.5 \times 10^{9}} = 1.04 \text{ms}
+$$<p>Aplicamos el mismo procedimiento para el procesador P2</p>
+$$
+\text{CICLOS}_{P1}··=·(0.1·\cdot·N)\cdot·2·+·(0.2·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·\\
+\text{CICLOS}_{P1}··=·2·\cdot·N
+$$<p>P2·tarda·2·millones·de·ciclos</p>
+<p>Para·calcular·el·tiempo·de·ejecución:</p>
+$$
+t_{\text{CPU2}}·=·\frac{\text{Ciclos}}{f_{\text{clk}}·=·\frac{2·\times·10^{6}}{3·\times·10^{9}}·=·0.67·\text{ms}
+$$<p>El procesador más rápido es que el tarda menos en terminar el <em>benchmark</em>. En este caso P2; para saber en qué medida:</p>
+$$
+n = \frac{R_2}{R_1} = \frac{t_{CPU1}}{t_{CPU2}} = 1.56
+$$<p>
+El P2 es $1.56$ veces más rápido que el P1</p>
+<p>Los CPI pueden obtenerse como:</p>
+$$
+\text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 \\
+\text{CPI2}·=·\frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}}·=·\frac{2·\cdot·N}{N}·=·2
+$$<p>Esto debe entender como en promedio ejecutan $2.6$ ciclos y $2$ ciclos.</p>
+</article>
+ 
+      
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+
+<div>
+
+</div>
+
+<div>
+
+</div>
+
+</div>
+
+<div class="flex flex-wrap justify-between">
+    <span>
+    
+      <a href="http://localhost:1313/lectures/arquitectura_1/" class="flex align-center">
+        <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#backward"></use></svg>
+        <span>Arquitectura del Computador I (SA8E06)</span>
+      </a>
+    
+    </span>
+    <span>
+    
+      <a href="http://localhost:1313/lectures/arquitectura_1/asistencia/" class="flex align-center">
+        <span>Control de asistencia</span>
+        <svg class="book-icon" aria-hidden="true"><use href="http://localhost:1313/lectures/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#forward"></use></svg>
+      </a>
+    
+    </span>
+  </div>
+
+ 
+        
+  
+ 
+        
+        
+  
+ 
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
+
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
+
+    
+  
+  <aside class="book-toc" aria-label="Table of Contents">
+    <div class="book-toc-content">
+      
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#problema-1">Problema 1</a></li>
+        <li><a href="#problema-2">Problema 2</a></li>
+        <li><a href="#problema-3">Problema 3</a></li>
+        <li><a href="#problema-4">Problema 4</a></li>
+        <li><a href="#problema--5">Problema  5</a></li>
+        <li><a href="#problema-6">Problema 6</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+
+
+
+
+
+    </div>
+  </aside>
+  
+ 
+  </div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

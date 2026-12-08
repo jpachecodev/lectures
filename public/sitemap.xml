@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/lectures/arquitectura_1/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/logica_digital/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/arquitectura_1/asistencia/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/pic/asistencia/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/pic/</loc>
+  </url><url>
+    <loc>http://localhost:1313/lectures/tags/</loc>
+  </url>
+</urlset>
