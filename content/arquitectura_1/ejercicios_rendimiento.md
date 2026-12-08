@@ -136,7 +136,7 @@ $$
 Para calcular el número de ciclos que tarda en ejecutarse en el P1, hacemos:
 
 $$
-\text{CICLOS}_{P1}  = (0.1·\cdot·N)\cdot 1 + (0.2·\cdot·N) \cdot 2 + (0.5·\cdot·N) \cdot 3 + (0.5·\cdot·N)·\cdot·3 \\
+\text{CICLOS}_{P1}  = (0.1 \cdot N)\cdot 1 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 3 + (0.5 \cdot N)·\cdot 3 \\
 \text{CICLOS}_{P1}  = 2.6 \cdot N
 $$
 
@@ -151,8 +151,8 @@ $$
 Aplicamos el mismo procedimiento para el procesador P2
 
 $$
-\text{CICLOS}_{P1}··=·(0.1·\cdot·N)\cdot·2·+·(0.2·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·\\
-\text{CICLOS}_{P1}··=·2·\cdot·N
+\text{CICLOS}_{P1}=(0.1 \cdot N) \cdot2 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 2 \\
+\text{CICLOS}_{P1}=2 \cdot N
 $$
 
  P2·tarda·2·millones·de·ciclos
@@ -160,7 +160,7 @@ $$
  Para·calcular·el·tiempo·de·ejecución:
 
 $$
-t_{\text{CPU2}}·=·\frac{\text{Ciclos}}{f_{\text{clk}}·=·\frac{2·\times·10^{6}}{3·\times·10^{9}}·=·0.67·\text{ms}
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}} = \frac{2 \times 10^{6}}{3 \times 10^{9}} = 0.67 \text{ms}
 $$
 
 El procesador más rápido es que el tarda menos en terminar el *benchmark*. En este caso P2; para saber en qué medida:
@@ -174,7 +174,7 @@ Los CPI pueden obtenerse como:
 
 $$
 \text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 \\
-\text{CPI2}·=·\frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}}·=·\frac{2·\cdot·N}{N}·=·2
+\text{CPI2} = \frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}} = \frac{2 \cdot N}{N} = 2
 $$
 
 Esto debe entender como en promedio ejecutan $2.6$ ciclos y $2$ ciclos.
