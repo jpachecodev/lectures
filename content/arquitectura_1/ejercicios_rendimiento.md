@@ -173,7 +173,9 @@ El P2 es $1.56$ veces más rápido que el P1
 Los CPI pueden obtenerse como:
 
 $$
-\text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 \\
+\text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 
+$$
+$$
 \text{CPI2} = \frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}} = \frac{2 \cdot N}{N} = 2
 $$
 
