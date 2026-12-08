@@ -136,7 +136,7 @@ $$
 Para calcular el número de ciclos que tarda en ejecutarse en el P1, hacemos:
 
 $$
-\text{CICLOS}_{P1}  = (0.1 \cdot N)\cdot 1 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 3 + (0.5 \cdot N)·\cdot 3 \\
+\text{CICLOS}_{P1}  = (0.1 \cdot N)\cdot 1 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 3 + (0.5 \cdot N) \cdot 3 \\
 \text{CICLOS}_{P1}  = 2.6 \cdot N
 $$
 
@@ -145,7 +145,7 @@ P1 tarda 2.6 millones de ciclos
 Para calcular el tiempo de ejecución:
 
 $$
-t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}} = \frac{2.6 \times 10^{6}}{2.5 \times 10^{9}} = 1.04 \text{ms}
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}}} = \frac{2.6 \times 10^{6}}{2.5 \times 10^{9}} = 1.04 \text{ms}
 $$
 
 Aplicamos el mismo procedimiento para el procesador P2
