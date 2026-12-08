@@ -160,7 +160,7 @@ $$
  Para·calcular·el·tiempo·de·ejecución:
 
 $$
-t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}} = \frac{2 \times 10^{6}}{3 \times 10^{9}} = 0.67 \text{ms}
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}}} = \frac{2 \times 10^{6}}{3 \times 10^{9}} = 0.67 \text{ms}
 $$
 
 El procesador más rápido es que el tarda menos en terminar el *benchmark*. En este caso P2; para saber en qué medida:
