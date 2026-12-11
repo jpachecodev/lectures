@@ -31,7 +31,7 @@ Solución Debemos aplicar la expresión siguiente para una sola instrucción: $$
 	<meta itemprop="name" content="Ejercicios de rendimiento del computador">
 	<meta itemprop="description" content="Ejercicios de rendimiento Problema 1 Un procesador P1 funciona a una frecuencia de 3 GHz y tiene un CPI de 1.5. ¿Cual es su rendimiento medido en instrucciones por segundo?
 Solución Debemos aplicar la expresión siguiente para una sola instrucción: $$ t_{\text{CPU1}} =\frac{\text{instrucciones} \cdot \text{CPI}}{f_{\text{clk}}}= \frac{1 \cdot 1.5}{3 \times 10^{9}} = 0.5 \times 10^{-9}\text{s} $$ Calculamos ahora el rendimiento como: $$ R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s} $$ Problema 2 Un procesador P2 funciona a una frecuencia de 2.5GHz y tiene un CPI de 1.0. ¿Cual es su rendimiento medido en instrucciones por segundo?">
-	<meta itemprop="wordCount" content="885">
+	<meta itemprop="wordCount" content="939">
 
 <title>Ejercicios de rendimiento del computador • Cátedras de Ingeniería - UC</title>
 <link rel="icon" href="http://localhost:1313/lectures/favicon.svg" type="image/svg+xml">
@@ -404,20 +404,20 @@ $$
 \text{TIPO}_D = 0.2 \cdot N \\
 $$<p>Para calcular el número de ciclos que tarda en ejecutarse en el P1, hacemos:</p>
 $$
-\text{CICLOS}_{P1}  = (0.1·\cdot·N)\cdot 1 + (0.2·\cdot·N) \cdot 2 + (0.5·\cdot·N) \cdot 3 + (0.5·\cdot·N)·\cdot·3 \\
+\text{CICLOS}_{P1}  = (0.1 \cdot N)\cdot 1 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 3 + (0.5 \cdot N) \cdot 3 \\
 \text{CICLOS}_{P1}  = 2.6 \cdot N
 $$<p>P1 tarda 2.6 millones de ciclos</p>
 <p>Para calcular el tiempo de ejecución:</p>
 $$
-t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}} = \frac{2.6 \times 10^{6}}{2.5 \times 10^{9}} = 1.04 \text{ms}
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}}} = \frac{2.6 \times 10^{6}}{2.5 \times 10^{9}} = 1.04 \text{ms}
 $$<p>Aplicamos el mismo procedimiento para el procesador P2</p>
 $$
-\text{CICLOS}_{P1}··=·(0.1·\cdot·N)\cdot·2·+·(0.2·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·+·(0.5·\cdot·N)·\cdot·2·\\
-\text{CICLOS}_{P1}··=·2·\cdot·N
+\text{CICLOS}_{P1}=(0.1 \cdot N) \cdot2 + (0.2 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 2 + (0.5 \cdot N) \cdot 2 \\
+\text{CICLOS}_{P1}=2 \cdot N
 $$<p>P2·tarda·2·millones·de·ciclos</p>
 <p>Para·calcular·el·tiempo·de·ejecución:</p>
 $$
-t_{\text{CPU2}}·=·\frac{\text{Ciclos}}{f_{\text{clk}}·=·\frac{2·\times·10^{6}}{3·\times·10^{9}}·=·0.67·\text{ms}
+t_{\text{CPU2}} = \frac{\text{Ciclos}}{f_{\text{clk}}} = \frac{2 \times 10^{6}}{3 \times 10^{9}} = 0.67 \text{ms}
 $$<p>El procesador más rápido es que el tarda menos en terminar el <em>benchmark</em>. En este caso P2; para saber en qué medida:</p>
 $$
 n = \frac{R_2}{R_1} = \frac{t_{CPU1}}{t_{CPU2}} = 1.56
@@ -425,8 +425,11 @@ $$<p>
 El P2 es $1.56$ veces más rápido que el P1</p>
 <p>Los CPI pueden obtenerse como:</p>
 $$
-\text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 \\
-\text{CPI2}·=·\frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}}·=·\frac{2·\cdot·N}{N}·=·2
+\text{CPI1} = \frac{\text{CICLOS}_{\text{P1}}}{\text{instrucciones}} = \frac{2.6 \cdot N}{N} = 2.6 
+$$<p>
+</p>
+$$
+\text{CPI2} = \frac{\text{CICLOS}_{\text{P2}}}{\text{instrucciones}} = \frac{2 \cdot N}{N} = 2
 $$<p>Esto debe entender como en promedio ejecutan $2.6$ ciclos y $2$ ciclos.</p>
 </article>
  
