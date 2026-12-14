@@ -3,7 +3,7 @@ title: "Inicio"
 type: docs
 ---
 
-# Cátedras de Ingeniería — Universidad de Carabobo
+# Cátedrasºº
 
 Repositorio central de guías de estudio, enunciados de ejercicios y material de apoyo para el semestre **2-2026** (Departamento de Sistemas y Automática):
 
