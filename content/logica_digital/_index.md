@@ -24,96 +24,6 @@ La calificación definitiva de la asignatura se compone de un **70 % correspondi
 
 ---
 
-## 2. Dinámica de las Evaluaciones Cortas Semanales
-
-Con el objetivo de consolidar cada tema inmediatamente después de su estudio y evitar la acumulación de dudas antes de los exámenes de corte, se aplicarán **9 pruebas cortas semanales** cuyo promedio aportará el **15 %** de la nota definitiva.
-
-El formato y la mecánica de aplicación seguirán tres lineamientos operativos:
-
-1. **Día y momento de aplicación:** Se realizarán los días **miércoles**, durante los últimos **15 a 20 minutos** de la sesión de clase.
-2. **Alcance de los contenidos:** Cada prueba corta evaluará de forma puntual (uno o dos ejercicios breves) el contenido desarrollado en la clase del martes de esa misma semana o de la semana inmediatamente anterior, según se indica en el cronograma.
-3. **Cálculo del componente:** Al finalizar el semestre se calculará el promedio aritmético simple de todas las pruebas cortas aplicadas durante el curso.
-
----
-
-## 3. Condiciones de Aprobación, Laboratorio y Recuperación
-
-Para aprobar la asignatura, el estudiante deberá cumplir de manera simultánea con los criterios académicos establecidos en el programa oficial de Lógica Digital. El incumplimiento de cualquiera de los requisitos mínimos impedirá la aprobación, aun cuando la suma aritmética alcance la nota mínima aprobatoria:
-
-1. **Aprobar al menos un (1) examen parcial.**
-2. **Aprobar el Laboratorio.**
-3. **Calificación acumulada de Teoría** (sobre el 70 % total de teoría) **$\ge 6.65$ puntos**.
-4. **Calificación definitiva** de la asignatura **$\ge 10$ puntos** (en escala de 0 a 20).
-
-> **Regla crítica sobre los exámenes parciales:** Si el estudiante no aprueba al menos uno de los tres exámenes parciales, la calificación definitiva de la asignatura se tomará directamente como el promedio de los exámenes parciales.
-
-En cuanto al componente práctico y al derecho a examen de recuperación, rigen las siguientes disposiciones:
-
-* **Aprobación del Laboratorio:** Es requisito indispensable no reprobar más de una (1) práctica y cumplir con los demás criterios internos establecidos por la coordinación de Laboratorio.
-* **Opción al Examen Recuperativo:** Tendrán derecho a presentar el examen recuperativo al final del semestre únicamente los estudiantes que cumplan simultáneamente con haber **aprobado el Laboratorio** y haber obtenido una **calificación definitiva $\ge 5$ puntos**.
-
-------
-
-## 2. Dinámica de las Evaluaciones Cortas Semanales
-
-Con el objetivo de consolidar cada tema inmediatamente después de su estudio y evitar la acumulación de dudas antes de los exámenes de corte, se aplicarán **9 pruebas cortas semanales** cuyo promedio aportará el **15 %** de la nota definitiva.
-
-El formato y la mecánica de aplicación seguirán tres lineamientos operativos:
-
-1. **Día y momento de aplicación:** Se realizarán los días **miércoles**, durante los últimos **15 a 20 minutos** de la sesión de clase.
-2. **Alcance de los contenidos:** Cada prueba corta evaluará de forma puntual (uno o dos ejercicios breves) el contenido desarrollado en la clase del martes de esa misma semana o de la semana inmediatamente anterior, según se indica en el cronograma.
-3. **Cálculo del componente:** Al finalizar el semestre se calculará el promedio aritmético simple de todas las pruebas cortas aplicadas durante el curso.
-
----
-
-## 3. Condiciones de Aprobación, Laboratorio y Recuperación
-
-Para aprobar la asignatura, el estudiante deberá cumplir de manera simultánea con los criterios académicos establecidos en el programa oficial de Lógica Digital. El incumplimiento de cualquiera de los requisitos mínimos impedirá la aprobación, aun cuando la suma aritmética alcance la nota mínima aprobatoria:
-
-1. **Aprobar al menos un (1) examen parcial.**
-2. **Aprobar el Laboratorio.**
-3. **Calificación acumulada de Teoría** (sobre el 70 % total de teoría) **$\ge 6.65$ puntos**.
-4. **Calificación definitiva** de la asignatura **$\ge 10$ puntos** (en escala de 0 a 20).
-
-> **Regla crítica sobre los exámenes parciales:** Si el estudiante no aprueba al menos uno de los tres exámenes parciales, la calificación definitiva de la asignatura se tomará directamente como el promedio de los exámenes parciales.
-
-En cuanto al componente práctico y al derecho a examen de recuperación, rigen las siguientes disposiciones:
-
-* **Aprobación del Laboratorio:** Es requisito indispensable no reprobar más de una (1) práctica y cumplir con los demás criterios internos establecidos por la coordinación de Laboratorio.
-* **Opción al Examen Recuperativo:** Tendrán derecho a presentar el examen recuperativo al final del semestre únicamente los estudiantes que cumplan simultáneamente con haber **aprobado el Laboratorio** y haber obtenido una **calificación definitiva $\ge 5$ puntos**.
-
-------
-
-## 2. Dinámica de las Evaluaciones Cortas Semanales
-
-Con el objetivo de consolidar cada tema inmediatamente después de su estudio y evitar la acumulación de dudas antes de los exámenes de corte, se aplicarán **9 pruebas cortas semanales** cuyo promedio aportará el **15 %** de la nota definitiva.
-
-El formato y la mecánica de aplicación seguirán tres lineamientos operativos:
-
-1. **Día y momento de aplicación:** Se realizarán los días **miércoles**, durante los últimos **15 a 20 minutos** de la sesión de clase.
-2. **Alcance de los contenidos:** Cada prueba corta evaluará de forma puntual (uno o dos ejercicios breves) el contenido desarrollado en la clase del martes de esa misma semana o de la semana inmediatamente anterior, según se indica en el cronograma.
-3. **Cálculo del componente:** Al finalizar el semestre se calculará el promedio aritmético simple de todas las pruebas cortas aplicadas durante el curso.
-
----
-
-## 3. Condiciones de Aprobación, Laboratorio y Recuperación
-
-Para aprobar la asignatura, el estudiante deberá cumplir de manera simultánea con los criterios académicos establecidos en el programa oficial de Lógica Digital. El incumplimiento de cualquiera de los requisitos mínimos impedirá la aprobación, aun cuando la suma aritmética alcance la nota mínima aprobatoria:
-
-1. **Aprobar al menos un (1) examen parcial.**
-2. **Aprobar el Laboratorio.**
-3. **Calificación acumulada de Teoría** (sobre el 70 % total de teoría) **$\ge 6.65$ puntos**.
-4. **Calificación definitiva** de la asignatura **$\ge 10$ puntos** (en escala de 0 a 20).
-
-> **Regla crítica sobre los exámenes parciales:** Si el estudiante no aprueba al menos uno de los tres exámenes parciales, la calificación definitiva de la asignatura se tomará directamente como el promedio de los exámenes parciales.
-
-En cuanto al componente práctico y al derecho a examen de recuperación, rigen las siguientes disposiciones:
-
-* **Aprobación del Laboratorio:** Es requisito indispensable no reprobar más de una (1) práctica y cumplir con los demás criterios internos establecidos por la coordinación de Laboratorio.
-* **Opción al Examen Recuperativo:** Tendrán derecho a presentar el examen recuperativo al final del semestre únicamente los estudiantes que cumplan simultáneamente con haber **aprobado el Laboratorio** y haber obtenido una **calificación definitiva $\ge 5$ puntos**.
-
-------
-
 ## 2. Dinámica de las evaluaciones cortas semanales
 
 Con el objetivo de consolidar cada tema inmediatamente después de su estudio y evitar la acumulación de dudas antes de los exámenes de corte, se aplicarán **9 pruebas cortas semanales** cuyo promedio aportará el **15 %** de la nota definitiva.
@@ -126,7 +36,7 @@ El formato y la mecánica de aplicación seguirán tres lineamientos operativos:
 
 ---
 
-## 3. Condiciones de Aprobación, Laboratorio y Recuperación
+## 3. Condiciones de aprobación, laboratorio y recuperación
 
 Para aprobar la asignatura, el estudiante deberá cumplir de manera simultánea con los criterios académicos establecidos en el programa oficial de Lógica Digital. El incumplimiento de cualquiera de los requisitos mínimos impedirá la aprobación, aun cuando la suma aritmética alcance la nota mínima aprobatoria:
 
@@ -142,7 +52,9 @@ En cuanto al componente práctico y al derecho a examen de recuperación, rigen 
 * **Aprobación del Laboratorio:** Es requisito indispensable no reprobar más de una (1) práctica y cumplir con los demás criterios internos establecidos por la coordinación de Laboratorio.
 * **Opción al Examen Recuperativo:** Tendrán derecho a presentar el examen recuperativo al final del semestre únicamente los estudiantes que cumplan simultáneamente con haber **aprobado el Laboratorio** y haber obtenido una **calificación definitiva $\ge 5$ puntos**.
 
---
+------
+
+
 
 ## 4. Cronograma de contenidos y evaluaciones (Semestre 2-2026)
 
@@ -165,3 +77,21 @@ El siguiente cronograma abarca las actividades desde la **Semana 5** (15 y 16 de
 | **Sem. 15** | **30/03 – 31/03** | **Unidad V — Clase #20:** Fundamentos de memorias, capacidad, direccionamiento, jerarquía, memoria ROM y expansión por bits y palabras | **Prueba Corta #11** (Mié 31/03): Contadores, registros con desplazamiento y memorias |
 | **Sem. 16** | **06/04 – 07/04** | **Evaluación de Corte** (martes), cierre de actas, revisión y entrega de notas de teoría (miércoles) | **Parcial 3 — 20 %** (Mar 06/04): Unidades IV y V |
 | **Sem. 17** | **12/04 – 17/04** | **Semana de Exámenes Recuperativos** | **Examen Recuperativo** (fecha por confirmar) |
+
+---
+
+## 5. Simuladores para circuitos lógicos
+
+[Enlace de descarga](https://drive.google.com/file/d/17eCjVzd8R7hCwuMKsC_AO7MajSBFY2_E/view?usp=sharing) del simulador LogiWorks:
+
+
+El prof. Villegas ha dispuesto en su Drive de este archivo junto a las siguientes instrucciones:
+
+LogicWorks es una aplicación que permite elaborar diseños de circuitos lógicos digitales. 
+Este software también será utilizado en el Laboratorio, pero en acá en la teoría les va a servir para la comprobación y comprensión de los circuitos digitales. 
+
+Instrucciones:
+- Descargue el archivo **Logic 4.rar** y descomprimalo en una carpeta de su elección.
+- Instale primero el archivo **LOGICWOR.exe** que es la aplicación principal.
+- Posteriormente instale la actualización **LW410Update.exe** que agregará elementos adicionales. En este paso la actualización buscará la localización donde fue instalada la aplicación principal; deben indicarle donde está ubicada.
+- Una vez instalado el software ya podrán abrir los archivos .cct que contienen los ejemplos y también realizar sus propios diseños.
