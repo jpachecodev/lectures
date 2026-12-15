@@ -1,5 +1,5 @@
 baseURL = "https://jpachecodev.github.io/lectures/"
-languageCode = "es"
+locale = "es"
 defaultContentLanguage = "es"
 title = "Cátedras de Ingeniería - UC"
 theme = "hugo-geekdoc"
@@ -8,7 +8,9 @@ theme = "hugo-geekdoc"
 geekdocOverwriteHTMLBase = true
 
 # Evita errores de espaciado conocidos en Geekdoc
-minify = false
+[minify]
+  minifyOutput = false
+
 
 [markup]
   [markup.goldmark]
