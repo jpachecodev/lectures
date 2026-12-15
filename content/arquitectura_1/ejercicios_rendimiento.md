@@ -1,7 +1,7 @@
 ---
 title: "Ejercicios de rendimiento del computador"
 weight: 89
-bookToc: true
+geekdocToC: 3
 ---
 # Ejercicios de rendimiento
 

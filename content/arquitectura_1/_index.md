@@ -1,7 +1,7 @@
 ---
 title: "Arquitectura del Computador I (SA8E06)"
 weight: 1
-bookCollapseSection: true
+geekdocCollapseSection: true
 ---
 
 # Arquitectura del Computador I (SA8E06)

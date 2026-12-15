@@ -1,7 +1,8 @@
 ---
 title: "Lógica digital"
 weight: 1
-bookCollapseSection: true
+geekdocCollapseSection: true
+katex: true
 ---
 
 # Lógica Digital (SA6E06/SA6T01)

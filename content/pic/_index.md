@@ -1,6 +1,7 @@
 ---
 title: Principios de Ingeniería de las Comunicaciones (EC7E05)
-bookCollapseSection: true
+geekdocCollapseSection: true
+katex: true
 ---
 
 # Contenido programático

@@ -1,7 +1,7 @@
 ---
 title: "Control de asistencia"
 weight: 90
-bookToc: true
+geekdocToC: 3
 ---
 
 Registro acumulado de asistencia por sesión para el período **2-2026** (clases Lunes).
