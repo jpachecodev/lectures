@@ -1,7 +1,7 @@
 baseURL = "https://jpachecodev.github.io/lectures/"
 locale = "es"
 defaultContentLanguage = "es"
-title = "Cátedras de Ingeniería - UC"
+title = "Prof. José Pacheco - Cátedras Ingeniería-UC"
 theme = "hugo-geekdoc"
 
 # Obligatorio para sitios alojados en subdirectorios de GitHub Pages (/lectures/)
@@ -38,6 +38,6 @@ geekdocOverwriteHTMLBase = true
   geekdocDarkModeDim = true       # Suaviza diagramas/imágenes en modo oscuro
 
   # Enlaces de edición/repositorio
-  geekdocRepo = "https://github.com/jpachecodev/lectures"
-  geekdocEditPath = "edit/main/content"
+  # geekdocRepo = "https://github.com/jpachecodev/lectures"
+  # geekdocEditPath = "edit/main/content"
 
