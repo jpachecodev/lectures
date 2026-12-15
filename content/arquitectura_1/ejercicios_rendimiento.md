@@ -1,7 +1,10 @@
 ---
 title: "Ejercicios de rendimiento del computador"
-weight: 89
+weight: 10
 geekdocToC: 3
+geekdocMath: true
+
+
 ---
 # Ejercicios de rendimiento
 
@@ -15,7 +18,7 @@ $$
 
 Calculamos ahora el rendimiento como:
 $$
-R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{intrucciones/s}
+R_{\text{P1}} = \frac{1}{t_{\text{CPU1}}} = \frac{1}{0.5 \times 10 ^{-9}} = 2 \times 10^{9} \, \text{instrucciones/s}
 $$
 
 ### Problema 2

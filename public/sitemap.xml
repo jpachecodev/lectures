@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/lectures/arquitectura_1/</loc>
+    <loc>https://jpachecodev.github.io/lectures/arquitectura_1/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/logica_digital/</loc>
+    <loc>https://jpachecodev.github.io/lectures/logica_digital/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/arquitectura_1/ejercicios_rendimiento/</loc>
+    <loc>https://jpachecodev.github.io/lectures/arquitectura_1/ejercicios_rendimiento/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/arquitectura_1/asistencia/</loc>
+    <loc>https://jpachecodev.github.io/lectures/arquitectura_1/asistencia/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/pic/asistencia/</loc>
+    <loc>https://jpachecodev.github.io/lectures/pic/asistencia/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/categories/</loc>
+    <loc>https://jpachecodev.github.io/lectures/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/</loc>
+    <loc>https://jpachecodev.github.io/lectures/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/pic/</loc>
+    <loc>https://jpachecodev.github.io/lectures/pic/</loc>
   </url><url>
-    <loc>http://localhost:1313/lectures/tags/</loc>
+    <loc>https://jpachecodev.github.io/lectures/tags/</loc>
   </url>
 </urlset>
