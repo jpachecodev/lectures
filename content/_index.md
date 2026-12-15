@@ -1,9 +1,10 @@
 ---
 title: "Inicio"
-type: docs
+geekdocToC: 3
+geekdocCollapseSection: true
 ---
 
-# Cátedrasºº
+# Cátedras
 
 Repositorio central de guías de estudio, enunciados de ejercicios y material de apoyo para el semestre **2-2026** (Departamento de Sistemas y Automática):
 
