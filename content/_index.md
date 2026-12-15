@@ -1,7 +1,6 @@
 ---
 title: "Inicio"
-geekdocToC: 3
-geekdocCollapseSection: true
+geekdocToC: false
 ---
 
 # Cátedras
